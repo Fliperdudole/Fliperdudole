@@ -1,65 +1,72 @@
-# Hi, I'm Brandon Sandoval
 
-Data Engineer in Nashville, TN. I build data pipelines, warehouses and Power BI reporting, and I check the numbers
-against the source before anything ships.
+# Hi, I'm Brandon
 
-## What I do
+I'm a data engineer in Nashville, TN. I spend most of my time building data pipelines, warehouses, and Power BI reports. I care a lot about where the numbers come from, so I make a point of tracing results back to their source before they go out.
 
-**Data Engineer, Healthcare Realty Trust** (a publicly traded healthcare REIT), since July 2026. I own the company's
-Microsoft Fabric environment:
+## Work
 
-- Metadata-driven Data Factory pipelines that load property and lease data into a medallion (bronze and silver) warehouse
-- Power BI semantic models and paginated reports built on T-SQL
-- Python and T-SQL tools that rebuild investor reporting from source data and tie it back to the published figures
+**Data Engineer — Healthcare Realty Trust**  
+*July 2026 – Present*
 
-Before that:
+I manage the company's Microsoft Fabric environment. Most of my work involves:
 
-- **Sales Analyst, The Cook and Boardman Group**: ran branch sales operations in Dynamics 365, built Salesforce and
-  Dynamics 365 dashboards, and replaced 40+ paid subscriptions with tools I built in Power Automate, Excel and VBA,
-  saving about $20,000 a year.
-- **Operations Associate, Process Automation and Data Analytics, Amazon**: wrote Python scripts that automated data
-  entry and report generation, cutting manual processing time 50%.
+- Building metadata-driven Data Factory pipelines to load property and lease data into bronze and silver layers.
+- Developing Power BI semantic models and paginated reports using T-SQL.
+- Writing Python and SQL tools to rebuild investor reporting from source data and check it against published figures.
 
-## Tools
+**Sales Analyst — The Cook and Boardman Group**
 
-- **Data:** Microsoft Fabric (Data Factory, Lakehouse, Warehouse, OneLake, Notebooks), medallion architecture,
-  SQL Server, PostgreSQL, Kimball dimensional modeling, REST APIs
-- **Languages:** SQL (T-SQL), Python (pandas, requests), DAX, Power Query M, TypeScript, VBA
-- **BI:** Power BI (semantic models, XMLA/TOM, paginated reports), Excel, Tableau
-- **Engineering:** FastAPI, React, React Native (Expo), Cloudflare Workers, pytest, Vitest, Playwright, Git, GitHub
-  Actions, Claude Code
+I worked with branch sales operations in Dynamics 365 and built dashboards in both Salesforce and Dynamics 365. I also replaced more than 40 paid subscriptions with tools I built using Power Automate, Excel, and VBA. That saved the company around $20,000 a year.
 
-## What I'm building
+**Operations Associate, Process Automation and Data Analytics — Amazon**
 
-These live in private repositories, so there's nothing to click, but I'm glad to walk through any of them.
+I wrote Python scripts to automate data entry and report generation, reducing manual processing time by about 50%.
 
-- **Risanu**: the business platform for my family's barber and salon supply business, live since November 2026. An
-  offline-first Android app (Expo, React Native) for sales, stock and customer balances, an English and Spanish
-  customer portal, an admin console, and an API on Cloudflare Workers. TypeScript monorepo; money is kept in integer
-  cents, costs use FIFO batches, and every change is an append-only record, covered by unit and property tests.
-- **job-hunter**: automates my own job search. A daily GitHub Action collects postings from public job boards,
-  Claude Code scores them and tailors a resume and cover letter that are fact-checked against one fact bank, and a
-  Playwright helper fills Greenhouse, Lever, Ashby and Workable forms for me to review and submit. It also tracks
-  every application from email. Python, 580+ tests.
-- **1099 tracker** (in progress): an app for a tax practice's 1099 clients, mostly delivery drivers, to log income,
-  receipts and mileage through the year and hand their preparer a year-end package. TypeScript, built on the same
-  patterns as Risanu.
+## Technologies
 
-## From school
+- **Data:** Microsoft Fabric, Data Factory, Lakehouse, Warehouse, OneLake, SQL Server, PostgreSQL, REST APIs, Kimball dimensional modeling
+- **Languages:** T-SQL, Python, DAX, Power Query M, TypeScript, VBA, C++
+- **BI:** Power BI, semantic models, XMLA/TOM, paginated reports, Excel, Tableau
+- **Development:** FastAPI, React, React Native (Expo), Cloudflare Workers, Git, GitHub Actions
+- **Testing:** pytest, Vitest, Playwright
 
-- **[Collegiate Compass](https://github.com/Fliperdudole/collegiate-compass)**: HackMT Hacker's Choice Award. I led a
-  15-person team that built a criteria-based college-matching platform in 24 hours and wrote front-end and back-end code.
-- **[HealthVault Hub](https://github.com/Fliperdudole/Healthcare-Database-System)**: a team-built healthcare database
-  system (MySQL, PHP, JavaScript) with patient and admin portals and an IEEE-style paper.
-- **[Riot Patch Notes Bot](https://github.com/Fliperdudole/Riot-Patch-Notes-Discord-Bot)**: a Python Discord bot that
-  checks for Valorant and League of Legends patch notes and notifies each server that uses it.
-- **[Logisim Computer](https://github.com/Fliperdudole/Logisim-Computer)**: a simple computer built from logic gates in
-  Logisim, with programs to run on it.
-- Coursework in [C++](https://github.com/Fliperdudole/CPP-OOPs) and
-  [x86-64 assembly](https://github.com/Fliperdudole/Assembly-Programs).
+## Things I've been building
 
-B.S. Computer Science, Middle Tennessee State University (2024) · Microsoft Certified: Azure Fundamentals (AZ-900) ·
-Six Sigma Certification · English and Spanish
+These projects are in private repositories, but I'm happy to talk through how they're built.
+
+**Risanu**
+
+I built Risanu for my family's barber and salon supply business. It's been live since November 2026 and handles sales, inventory, and customer balances.
+
+It includes an offline-first Android app built with Expo and React Native, a customer portal in English and Spanish, an admin console, and an API running on Cloudflare Workers.
+
+The backend is a TypeScript monorepo. I keep money in integer cents, calculate inventory costs using FIFO batches, and record changes as append-only records rather than overwriting history.
+
+**job-hunter**
+
+I got tired of managing job applications manually, so I built a set of tools to handle most of the repetitive work.
+
+A daily GitHub Action collects job postings from public job boards. Claude Code evaluates the listings and prepares tailored resumes and cover letters using a fact bank so the information stays consistent. A Playwright helper fills out applications on Greenhouse, Lever, Ashby, and Workable for me to review and submit. It also tracks applications through email.
+
+Built with Python and currently has more than 580 tests.
+
+**1099 tracker** *(in progress)*
+
+An app I'm building for a tax practice. Its clients, many of them delivery drivers, can keep track of income, receipts, and mileage throughout the year. The goal is to make tax time easier by giving their preparer an organized year-end package.
+
+Built with TypeScript using many of the same patterns as Risanu.
+
+## From college
+
+- [Collegiate Compass](https://github.com/Fliperdudole/collegiate-compass) — Led a 15-person team that built a college-matching platform in 24 hours. Won the HackMT Hacker's Choice Award.
+- [HealthVault Hub](https://github.com/Fliperdudole/Healthcare-Database-System) — Team-built healthcare database system using MySQL, PHP, and JavaScript, with patient and admin portals.
+- [Riot Patch Notes Bot](https://github.com/Fliperdudole/Riot-Patch-Notes-Discord-Bot) — Python Discord bot that monitors Valorant and League of Legends patch notes.
+- [Logisim Computer](https://github.com/Fliperdudole/Logisim-Computer) — Built a simple computer from logic gates in Logisim, along with programs to run on it.
+- [C++ OOP](https://github.com/Fliperdudole/CPP-OOPs) · [x86-64 Assembly](https://github.com/Fliperdudole/Assembly-Programs)
+
+**Education:** B.S. Computer Science, Middle Tennessee State University (2024)  
+**Certifications:** Microsoft Azure Fundamentals (AZ-900), Six Sigma  
+**Languages:** English and Spanish
 
 ## Contact
 
